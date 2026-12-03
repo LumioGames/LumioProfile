@@ -35,3 +35,16 @@ npm run verify
 `npm run verify` 依次执行 `typecheck`、49 项单元与回归测试、隔离目录无插件裁剪验证（`verify:optional`）、Perfetto 转换与零导入错误验证（`verify:perfetto`）、Node 主线程 + Worker + CPU 采样全链路演示（`demo`）、Chrome 双页面 + 双 Worker + COOP/COEP 共享时间轴验证（`verify:browser`，headless）及文档链接检查（`verify:docs`）。所有产物写入本地 `artifacts/`，默认不上传。
 
 性能复测使用 `npm run benchmark`、`npm run benchmark:throughput`、`npm run benchmark:browser`，必要时补充 `npm run benchmark:cpu`，均应串行执行。
+
+## Lumio Games 生态
+
+LumioProfile 是 [Lumio Games（lumiogames.cn）](https://lumiogames.cn/) 面向高质量、商业级 AI 游戏研发的公开工具链之一（海外镜像：[lumio.games](https://lumio.games/)）：
+
+- **[Lumio Games 官网](https://lumiogames.cn/)** — 跨平台浏览器即点即玩的 AI Native 游戏平台（海外：[lumio.games](https://lumio.games/)）
+- **[创作中心（Studio）](https://lumiogames.cn/studio/)** — 免费免服务器游戏托管、版本发布、SDK 文档与作者 API 密钥
+- **[技术博客](https://blog.lumiogames.cn/)** — 游戏系统、AI 工作流与工程实践笔记（海外：[blog.lumio.games](https://blog.lumio.games/)）
+- **[LGUI](https://github.com/LumioGames/LGUI)** — 面向 AI Agent 的跨引擎游戏 UI 框架，不依赖引擎、支持浏览器预览并导出至 Unity（源码公开）
+- **[LumioTemplate](https://github.com/LumioGames/LumioTemplate)** — 面向 AI 编程的跨平台游戏开发脚手架（源码公开）
+- **[Bowerbird](https://github.com/LumioGames/Bowerbird)** — 本地文件夹即资产库、支持 3D 预览与 MCP 接口的游戏资产管理器（源码公开）
+- **[LumioSDK](https://github.com/LumioGames/LumioSDK)** — `@lumiogames/sdk`，提供登录、云存档、排行榜、成就与聊天能力（源码公开）
+- **[LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** — 面向多 Agent 规范驱动开发与对抗审查的框架插件（MIT）
